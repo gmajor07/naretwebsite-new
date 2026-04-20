@@ -1,0 +1,452 @@
+[19-May-2025 10:34:20 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php:13
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php(13): PDO->__construct('mysql:host=loca...', 'root', Object(SensitiveParameterValue))
+#1 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php on line 13
+[19-May-2025 10:34:51 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php:13
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php(13): PDO->__construct('mysql:host=loca...', 'root', Object(SensitiveParameterValue))
+#1 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php on line 13
+[19-May-2025 10:35:42 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php:13
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php(13): PDO->__construct('mysql:host=loca...', 'root', Object(SensitiveParameterValue))
+#1 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php on line 13
+[19-May-2025 10:50:13 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php:13
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php(13): PDO->__construct('mysql:host=loca...', 'root', Object(SensitiveParameterValue))
+#1 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php on line 13
+[21-May-2025 09:04:00 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 09:04:33 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 09:04:40 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 09:07:08 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/naretwebsite/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/functions.php on line 237
+[21-May-2025 09:08:59 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 09:09:04 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 09:09:51 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 09:10:15 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 09:12:04 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 09:14:55 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 09:20:48 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 09:29:43 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 09:30:24 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 09:31:38 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 09:34:01 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/naretwebsite/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/functions.php on line 237
+[21-May-2025 09:35:42 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 09:40:50 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/naretwebsite/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/functions.php on line 237
+[21-May-2025 09:43:58 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/naretwebsite/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/functions.php on line 237
+[21-May-2025 09:44:40 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/naretwebsite/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/functions.php on line 237
+[21-May-2025 09:45:34 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 09:46:14 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 10:02:11 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 11:13:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Field 'page' doesn't have a default value in /home/naretcot/public_html/naretwebsite/admin/manage_deci.php:19
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/admin/manage_deci.php(19): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/admin/manage_deci.php on line 19
+[21-May-2025 11:14:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Field 'page' doesn't have a default value in /home/naretcot/public_html/naretwebsite/admin/manage_deci.php:19
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/admin/manage_deci.php(19): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/admin/manage_deci.php on line 19
+[21-May-2025 11:15:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Field 'page' doesn't have a default value in /home/naretcot/public_html/naretwebsite/admin/manage_deci.php:19
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/admin/manage_deci.php(19): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/admin/manage_deci.php on line 19
+[21-May-2025 17:19:58 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[21-May-2025 17:20:26 UTC] PHP Fatal error:  Cannot redeclare handleImageUpload() (previously declared in /home/naretcot/public_html/naretwebsite/includes/functions.php:234) in /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php on line 31
+[24-May-2025 06:08:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/naretcot/public_html/naretwebsite/includes/db.php:9
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/includes/db.php(9): mysqli->__construct('web195', 'naretcot_root', Object(SensitiveParameterValue), 'naretcot_custom...')
+#1 /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php(2): require_once('/home/naretcot/...')
+#2 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/db.php on line 9
+[24-May-2025 06:27:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/naretcot/public_html/naretwebsite/includes/db.php:9
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/includes/db.php(9): mysqli->__construct('web195', 'naretcot_root', Object(SensitiveParameterValue), 'naretcot_custom...')
+#1 /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php(2): require_once('/home/naretcot/...')
+#2 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/db.php on line 9
+[24-May-2025 06:27:59 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/naretcot/public_html/naretwebsite/includes/db.php:9
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/includes/db.php(9): mysqli->__construct('web195', 'naretcot_root', Object(SensitiveParameterValue), 'naretcot_custom...')
+#1 /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php(2): require_once('/home/naretcot/...')
+#2 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/db.php on line 9
+[24-May-2025 06:28:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/naretcot/public_html/naretwebsite/includes/db.php:9
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/includes/db.php(9): mysqli->__construct('web195', 'naretcot_root', Object(SensitiveParameterValue), 'naretcot_custom...')
+#1 /home/naretcot/public_html/naretwebsite/admin/login.php(3): require_once('/home/naretcot/...')
+#2 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/db.php on line 9
+[24-May-2025 06:28:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/naretcot/public_html/naretwebsite/includes/db.php:9
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/includes/db.php(9): mysqli->__construct('web195', 'naretcot_root', Object(SensitiveParameterValue), 'naretcot_custom...')
+#1 /home/naretcot/public_html/naretwebsite/admin/login.php(3): require_once('/home/naretcot/...')
+#2 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/db.php on line 9
+[24-May-2025 06:28:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/naretcot/public_html/naretwebsite/includes/db.php:9
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/includes/db.php(9): mysqli->__construct('web195', 'naretcot_root', Object(SensitiveParameterValue), 'naretcot_custom...')
+#1 /home/naretcot/public_html/naretwebsite/admin/login.php(3): require_once('/home/naretcot/...')
+#2 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/db.php on line 9
+[24-May-2025 06:28:49 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/naretcot/public_html/naretwebsite/includes/db.php:9
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/includes/db.php(9): mysqli->__construct('web195', 'naretcot_root', Object(SensitiveParameterValue), 'naretcot_custom...')
+#1 /home/naretcot/public_html/naretwebsite/admin/login.php(3): require_once('/home/naretcot/...')
+#2 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/db.php on line 9
+[24-May-2025 06:30:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/naretcot/public_html/naretwebsite/includes/db.php:9
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/includes/db.php(9): mysqli->__construct('web195', 'naretcot_root', Object(SensitiveParameterValue), 'naretcot_custom...')
+#1 /home/naretcot/public_html/naretwebsite/admin/login.php(3): require_once('/home/naretcot/...')
+#2 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/db.php on line 9
+[24-May-2025 06:30:35 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/naretcot/public_html/naretwebsite/includes/db.php:9
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/includes/db.php(9): mysqli->__construct('web195', 'naretcot_root', Object(SensitiveParameterValue), 'naretcot_custom...')
+#1 /home/naretcot/public_html/naretwebsite/admin/login.php(3): require_once('/home/naretcot/...')
+#2 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/db.php on line 9
+[24-May-2025 08:20:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/naretcot/public_html/naretwebsite/includes/db.php:9
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/includes/db.php(9): mysqli->__construct('web195', 'naretcot_root', Object(SensitiveParameterValue), 'naretcot_custom...')
+#1 /home/naretcot/public_html/naretwebsite/admin/manage_services.php(3): require_once('/home/naretcot/...')
+#2 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/db.php on line 9
+[24-May-2025 08:21:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/naretcot/public_html/naretwebsite/includes/db.php:9
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/includes/db.php(9): mysqli->__construct('web195', 'naretcot_root', Object(SensitiveParameterValue), 'naretcot_custom...')
+#1 /home/naretcot/public_html/naretwebsite/admin/login.php(3): require_once('/home/naretcot/...')
+#2 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/db.php on line 9
+[24-May-2025 08:22:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/naretcot/public_html/naretwebsite/includes/db.php:9
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/includes/db.php(9): mysqli->__construct('web195', 'naretcot_root', Object(SensitiveParameterValue), 'naretcot_custom...')
+#1 /home/naretcot/public_html/naretwebsite/admin/login.php(3): require_once('/home/naretcot/...')
+#2 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/db.php on line 9
+[24-May-2025 08:24:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/naretcot/public_html/naretwebsite/includes/db.php:9
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/includes/db.php(9): mysqli->__construct('web195', 'naretcot_root', Object(SensitiveParameterValue), 'naretcot_custom...')
+#1 /home/naretcot/public_html/naretwebsite/admin/manage_carousel.php(2): require_once('/home/naretcot/...')
+#2 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/db.php on line 9
+[24-May-2025 08:24:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/naretcot/public_html/naretwebsite/includes/db.php:9
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/includes/db.php(9): mysqli->__construct('web195', 'naretcot_root', Object(SensitiveParameterValue), 'naretcot_custom...')
+#1 /home/naretcot/public_html/naretwebsite/admin/manage_works.php(3): require_once('/home/naretcot/...')
+#2 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/includes/db.php on line 9
+[24-May-2025 09:29:01 UTC] PHP Warning:  Undefined array key "id" in /home/naretcot/public_html/naretwebsite/admin/manage_about.php on line 36
+[24-May-2025 09:30:20 UTC] PHP Warning:  Undefined array key "id" in /home/naretcot/public_html/naretwebsite/admin/manage_about.php on line 36
+[24-May-2025 09:40:28 UTC] PHP Warning:  Undefined array key "id" in /home/naretcot/public_html/naretwebsite/admin/manage_about.php on line 36
+[27-May-2025 08:28:25 UTC] PHP Warning:  Undefined array key "id" in /home/naretcot/public_html/naretwebsite/admin/manage_about.php on line 36
+[27-May-2025 08:28:34 UTC] PHP Warning:  Undefined array key "id" in /home/naretcot/public_html/naretwebsite/admin/manage_about.php on line 36
+[27-May-2025 08:32:49 UTC] PHP Warning:  Undefined array key "id" in /home/naretcot/public_html/naretwebsite/admin/manage_about.php on line 36
+[27-May-2025 10:41:46 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php:13
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php(13): PDO->__construct('mysql:host=loca...', 'root', Object(SensitiveParameterValue))
+#1 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php on line 13
+[27-May-2025 10:58:44 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php:17) in /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php on line 78
+[27-May-2025 11:05:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'where clause' in /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php:65
+Stack trace:
+#0 /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php(65): mysqli->prepare('DELETE FROM abo...')
+#1 {main}
+  thrown in /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php on line 65
+[27-May-2025 11:05:16 UTC] PHP Warning:  Undefined variable $points in /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php on line 137
+[27-May-2025 11:05:16 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/naretcot/public_html/naretwebsite/admin/manage_about_points.php on line 137
+[26-Jun-2025 19:00:11 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[26-Jun-2025 19:00:11 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[26-Jun-2025 19:00:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_connection.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/reset_password.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/reset_password.php on line 3
+[26-Jun-2025 19:00:21 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 156
+[26-Jun-2025 19:00:21 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 156
+[26-Jun-2025 19:00:21 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 162
+[26-Jun-2025 19:00:21 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 162
+[26-Jun-2025 19:00:40 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[26-Jun-2025 19:00:40 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[26-Jun-2025 19:00:40 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_connection.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/reset_password.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/reset_password.php on line 3
+[26-Jun-2025 21:33:36 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[26-Jun-2025 21:33:36 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[26-Jun-2025 21:33:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_connection.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/reset_password.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/reset_password.php on line 3
+[28-Jun-2025 15:19:32 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 156
+[28-Jun-2025 15:19:32 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 156
+[28-Jun-2025 15:19:32 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 162
+[28-Jun-2025 15:19:32 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 162
+[28-Jun-2025 17:29:35 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[28-Jun-2025 17:29:35 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[28-Jun-2025 17:29:35 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_connection.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/reset_password.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/reset_password.php on line 3
+[29-Jun-2025 05:11:10 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 156
+[29-Jun-2025 05:11:10 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 156
+[29-Jun-2025 05:11:10 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 162
+[29-Jun-2025 05:11:10 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 162
+[29-Jun-2025 17:29:20 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[29-Jun-2025 17:29:20 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[29-Jun-2025 17:29:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_connection.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/reset_password.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/reset_password.php on line 3
+[30-Jun-2025 11:38:33 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 156
+[30-Jun-2025 11:38:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 156
+[30-Jun-2025 11:38:33 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 162
+[30-Jun-2025 11:38:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 162
+[30-Jun-2025 20:43:13 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 156
+[30-Jun-2025 20:43:13 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 156
+[30-Jun-2025 20:43:13 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 162
+[30-Jun-2025 20:43:13 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 162
+[01-Jul-2025 17:27:25 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[01-Jul-2025 17:27:25 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[01-Jul-2025 17:27:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_connection.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/reset_password.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/reset_password.php on line 3
+[13-Jul-2025 14:53:25 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/naretcot/public_html/admin/visitor_stats.php on line 143
+[13-Jul-2025 14:53:25 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/naretcot/public_html/admin/visitor_stats.php on line 147
+[13-Jul-2025 14:53:41 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/naretcot/public_html/admin/visitor_stats.php on line 143
+[13-Jul-2025 14:53:41 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/naretcot/public_html/admin/visitor_stats.php on line 147
+[13-Jul-2025 18:12:29 UTC] PHP Warning:  require_once(includes/db.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/track.php on line 2
+[13-Jul-2025 18:12:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/track.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/track.php on line 2
+[13-Jul-2025 18:13:00 UTC] PHP Warning:  require_once(includes/db.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/track.php on line 2
+[13-Jul-2025 18:13:00 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/track.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/track.php on line 2
+[15-Jul-2025 22:51:18 UTC] PHP Warning:  require_once(includes/db.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/track.php on line 2
+[15-Jul-2025 22:51:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/track.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/track.php on line 2
+[16-Jul-2025 22:50:16 UTC] PHP Warning:  require_once(includes/db.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/track.php on line 2
+[16-Jul-2025 22:50:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/track.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/track.php on line 2
+[18-Jul-2025 22:49:50 UTC] PHP Warning:  require_once(includes/db.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/track.php on line 2
+[18-Jul-2025 22:49:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/track.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/track.php on line 2
+[20-Aug-2025 15:45:40 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/includes/functions.php on line 237
+[20-Aug-2025 15:46:28 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/includes/functions.php on line 237
+[20-Aug-2025 15:47:05 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/includes/functions.php on line 237
+[20-Aug-2025 15:48:16 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/includes/functions.php on line 237
+[20-Aug-2025 15:50:43 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/includes/functions.php on line 237
+[20-Aug-2025 15:55:43 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/includes/functions.php on line 237
+[20-Aug-2025 15:56:56 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/includes/functions.php on line 237
+[20-Aug-2025 15:58:13 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/includes/functions.php on line 237
+[20-Aug-2025 16:04:54 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/includes/functions.php on line 237
+[20-Aug-2025 16:05:15 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/includes/functions.php on line 237
+[20-Aug-2025 16:06:18 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/includes/functions.php on line 237
+[20-Aug-2025 16:06:40 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/includes/functions.php on line 237
+[20-Aug-2025 16:07:47 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/includes/functions.php on line 237
+[20-Aug-2025 16:08:05 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/includes/functions.php on line 237
+[20-Aug-2025 16:09:19 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/includes/functions.php on line 237
+[20-Aug-2025 16:10:53 UTC] PHP Fatal error:  Uncaught Exception: File upload failed or no file selected in /home/naretcot/public_html/includes/functions.php:237
+Stack trace:
+#0 /home/naretcot/public_html/admin/manage_carousel.php(15): handleImageUpload('image', '../assets/img/c...')
+#1 {main}
+  thrown in /home/naretcot/public_html/includes/functions.php on line 237
+[02-Sep-2025 14:16:54 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 156
+[02-Sep-2025 14:16:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 156
+[02-Sep-2025 14:16:54 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 162
+[02-Sep-2025 14:16:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 162
+[05-Oct-2025 20:35:49 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 156
+[05-Oct-2025 20:35:49 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 156
+[05-Oct-2025 20:35:49 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 162
+[05-Oct-2025 20:35:49 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 162
+[05-Oct-2025 20:35:52 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[05-Oct-2025 20:35:52 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[05-Oct-2025 20:35:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_connection.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/reset_password.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/reset_password.php on line 3
+[05-Oct-2025 20:35:53 UTC] PHP Warning:  require_once(includes/db.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/track.php on line 2
+[05-Oct-2025 20:35:53 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/track.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/track.php on line 2
+[18-Oct-2025 13:08:12 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 156
+[18-Oct-2025 13:08:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 156
+[18-Oct-2025 13:08:12 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 162
+[18-Oct-2025 13:08:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 162
+[18-Oct-2025 13:08:17 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[18-Oct-2025 13:08:17 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[18-Oct-2025 13:08:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_connection.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/reset_password.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/reset_password.php on line 3
+[18-Oct-2025 13:08:18 UTC] PHP Warning:  require_once(includes/db.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/track.php on line 2
+[18-Oct-2025 13:08:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/track.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/track.php on line 2
+[28-Dec-2025 12:42:59 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[28-Dec-2025 12:42:59 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[28-Dec-2025 12:42:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_connection.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/reset_password.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/reset_password.php on line 3
+[02-Feb-2026 17:23:16 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 156
+[02-Feb-2026 17:23:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 156
+[02-Feb-2026 17:23:16 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 162
+[02-Feb-2026 17:23:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 162
+[02-Feb-2026 17:23:23 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[02-Feb-2026 17:23:23 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[02-Feb-2026 17:23:23 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_connection.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/reset_password.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/reset_password.php on line 3
+[02-Feb-2026 17:23:24 UTC] PHP Warning:  require_once(includes/db.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/track.php on line 2
+[02-Feb-2026 17:23:24 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/track.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/track.php on line 2
+[13-Feb-2026 10:12:08 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 156
+[13-Feb-2026 10:12:08 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 156
+[13-Feb-2026 10:12:08 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 162
+[13-Feb-2026 10:12:08 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 162
+[13-Feb-2026 10:12:22 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[13-Feb-2026 10:12:22 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[13-Feb-2026 10:12:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_connection.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/reset_password.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/reset_password.php on line 3
+[13-Feb-2026 10:12:23 UTC] PHP Warning:  require_once(includes/db.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/track.php on line 2
+[13-Feb-2026 10:12:23 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/track.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/track.php on line 2
+[18-Feb-2026 10:20:11 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 156
+[18-Feb-2026 10:20:11 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 156
+[18-Feb-2026 10:20:11 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 162
+[18-Feb-2026 10:20:11 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 162
+[18-Feb-2026 10:20:18 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[18-Feb-2026 10:20:18 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[18-Feb-2026 10:20:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_connection.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/reset_password.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/reset_password.php on line 3
+[18-Feb-2026 10:20:19 UTC] PHP Warning:  require_once(includes/db.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/track.php on line 2
+[18-Feb-2026 10:20:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/track.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/track.php on line 2
+[19-Feb-2026 17:09:21 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 156
+[19-Feb-2026 17:09:21 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 156
+[19-Feb-2026 17:09:21 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 162
+[19-Feb-2026 17:09:21 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 162
+[19-Feb-2026 17:09:27 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[19-Feb-2026 17:09:27 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[19-Feb-2026 17:09:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_connection.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/reset_password.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/reset_password.php on line 3
+[16-Mar-2026 10:29:12 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 156
+[16-Mar-2026 10:29:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 156
+[16-Mar-2026 10:29:12 UTC] PHP Warning:  Trying to access array offset on null in /home/naretcot/public_html/admin/changepass.php on line 162
+[16-Mar-2026 10:29:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/naretcot/public_html/admin/changepass.php on line 162
+[16-Mar-2026 10:29:18 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[16-Mar-2026 10:29:18 UTC] PHP Warning:  require(db_connection.php): Failed to open stream: No such file or directory in /home/naretcot/public_html/admin/reset_password.php on line 3
+[16-Mar-2026 10:29:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_connection.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/naretcot/public_html/admin/reset_password.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/naretcot/public_html/admin/reset_password.php on line 3
