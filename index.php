@@ -1,3 +1,3 @@
 <?php
-header('Location: /naretwebsite-new/', true, 302);
+header('Location: /naretwebsite/', true, 302);
 exit;
