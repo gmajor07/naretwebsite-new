@@ -15,13 +15,13 @@ $pageDescription = nw_excerpt($ctaContent['title'] ?? 'Contact Naret Company Lim
 require_once __DIR__ . '/includes/header.php';
 ?>
 
-<div class="page-title">
+<div class="page-title contact-page-title">
   <div class="heading">
     <div class="container">
       <div class="row d-flex justify-content-center text-center">
         <div class="col-lg-8">
           <h1 class="heading-title">Contact</h1>
-          <p class="mb-0"><?= htmlspecialchars($ctaContent['title'] ?? 'Get in touch with Naret Company Limited.') ?></p>
+          <p class="mb-0">Let’s discuss how Naret can help keep your operations safe, efficient, and professional.</p>
         </div>
       </div>
     </div>
