@@ -22,6 +22,7 @@ require_once __DIR__ . '/includes/header.php';
         <div class="col-lg-8">
           <h1 class="heading-title">About</h1>
           <p class="mb-0"><?= htmlspecialchars($aboutContent['content'] ?? 'Naret Company Limited was established in 2017 to provide the best services in miscellaneous port services, surveyor, fumigation, and general cleanness.') ?></p>
+          <p class="deployment-test-note mb-0">Deployment test: this page was updated from Git.</p>
         </div>
       </div>
     </div>
